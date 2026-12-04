@@ -1,11 +1,7 @@
 # Personages
 
-De belangrijkste personages uit dit universum.
-
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
 | Naam | Rol | Eerste verschijning |
 |---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Michael De Santa | Gepensioneerde bankovervaller en familieman | Proloog (North Yankton) |
+| Franklin Clinton | Jonge straatcrimineel en getalenteerde bestuurder | Missie: Franklin and Lamar |
+| Trevor Philips | Onvoorspelbare crimineel en ex-piloot | Proloog (North Yankton) |
