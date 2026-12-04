@@ -1,17 +1,10 @@
 # Locaties
 
-De plaatsen waar dit universum zich afspeelt.
+## Los Santos
+Los Santos is een grote, zonnige kuststad die sterk is geïnspireerd op Los Angeles. De stad bestaat uit luxe wijken zoals Vinewood en Rockford Hills, maar ook uit armere buitenwijken zoals Grove Street en Strawberry.
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+## Blaine County
+Blaine County is het uitgestrekte plattelands- en woestijngebied ten noorden van Los Santos. Hier vind je onder andere het vervallen dorp Sandy Shores, waar Trevor woont en zijn illegale handel runt.
 
-## VUL AAN
-
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
-
-## VUL AAN
-
-VUL AAN
-
-## VUL AAN
-
-VUL AAN
+## Mount Chiliad
+Mount Chiliad is de hoogste berg van San Andreas en ligt in het noorden van de kaart. Vanaf de top heb je uitzicht over bijna de hele wereld en kun je via een kabelbaan of wandelpaden naar beneden.
